@@ -1,0 +1,3 @@
+# DAILYSPOON · WATCH & COOK
+# One cooking video a line:   TITLE | LINK FROM GOOGLE DRIVE
+# To add a video: put it in the folder COOKING VIDEOS in Google Drive. There, tap Share, then Copy link. Add a line here with that link.
