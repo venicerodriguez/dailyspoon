@@ -1,6 +1,6 @@
 # DailySpoon
 
-Our family table: the week's meals, the market run, the bills and the cooking videos. It opens with the Family Link.
+Our family table: the week's meals, the market run, the bills and the cooking videos. It opens with the Family Code.
 
 ## To add a cooking video
 
