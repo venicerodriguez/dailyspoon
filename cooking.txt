@@ -1,3 +1,4 @@
 # DAILYSPOON · WATCH & COOK
-# One cooking video a line:   TITLE | LINK FROM GOOGLE DRIVE
-# To add a video: put it in the folder COOKING VIDEOS in Google Drive. There, tap Share, then Copy link. Add a line here with that link.
+# One video to a line: TITLE | where the video is
+# Kept with the site, write its file name: Chicken Adobo | Chicken Adobo.mp4
+# Kept in Google Drive, write its link: Chicken Adobo | the link
