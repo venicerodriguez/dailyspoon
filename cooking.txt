@@ -2,6 +2,8 @@
 # One video to a line: TITLE | where the video is
 # Kept with the site, write its file name: Nilaga | Nilaga.mp4
 # Kept in Google Drive, write its link: Nilaga | the link
+DAILYSPOON GUIDE | DAILYSPOON GUIDE.mp4
+Little Chef | Little Chef.mp4
 Nilaga | Nilaga.mp4
 Sinigang | Sinigang.mp4
 Macaroni Soup | Macaroni Soup.mp4
@@ -29,3 +31,18 @@ Peanut Butter Sandwich | Peanut Butter Sandwich.mp4
 Cheese Pimiento Sandwich | Cheese Pimiento Sandwich.mp4
 Spanish Bread | Spanish Bread.mp4
 Doughnuts | Doughnuts.mp4
+Ham | Ham.mp4
+TJ Hotdogs | TJ Hotdogs.mp4
+Luncheon Meat | Luncheon Meat.mp4
+Breaded Patties | Breaded Patties.mp4
+Hungarian Sausages | Hungarian Sausages.mp4
+Kikiam | Kikiam.mp4
+Nuggets | Nuggets.mp4
+Bologna | Bologna.mp4
+Grilled Fish | Grilled Fish.mp4
+Veggies | Veggies.mp4
+Yakisoba Pancit Canton | Yakisoba Pancit Canton.mp4
+Lucky Me Pancit Canton | Lucky Me Pancit Canton.mp4
+Nissin Cup Noodle Soup | Nissin Cup Noodle Soup.mp4
+Maggi Beef Noodle Soup | Maggi Beef Noodle Soup.mp4
+Sundae, Yum Burger and Fries | Sundae Yum Burger and Fries.mp4
