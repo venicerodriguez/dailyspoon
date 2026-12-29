@@ -1,4 +1,24 @@
 # DAILYSPOON · WATCH & COOK
 # One video to a line: TITLE | where the video is
-# Kept with the site, write its file name: Chicken Adobo | Chicken Adobo.mp4
-# Kept in Google Drive, write its link: Chicken Adobo | the link
+# Kept with the site, write its file name: Nilaga | Nilaga.mp4
+# Kept in Google Drive, write its link: Nilaga | the link
+Nilaga | Nilaga.mp4
+Sinigang | Sinigang.mp4
+Macaroni Soup | Macaroni Soup.mp4
+Fried Fish | Fried Fish.mp4
+Paksiw na Isda | Paksiw na Isda.mp4
+Burgers | Burgers.mp4
+Pizza Bread | Pizza Bread.mp4
+Fried Chicken Skin & Soup | Fried Chicken Skin and Soup.mp4
+Corned Beef Hash | Corned Beef Hash.mp4
+Steak | Steak.mp4
+French Fries | French Fries.mp4
+Scrambled Eggs | Scrambled Eggs.mp4
+Fish Omelette | Fish Omelette.mp4
+Longganisa | Longganisa.mp4
+Dried Fish | Dried Fish.mp4
+Pancit Bihon | Pancit Bihon.mp4
+Spaghetti | Spaghetti.mp4
+Sautéed Veggies | Sauteed Veggies.mp4
+Siomai | Siomai.mp4
+Shanghai Rolls | Shanghai Rolls.mp4
