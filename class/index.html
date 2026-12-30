@@ -32,6 +32,7 @@
 <p id="fmB" class="s" hidden>Please update this device's browser (Chrome or Safari), then open this page again.</p>
 <p id="fmN" class="s" hidden>No connection. Connect to the internet, then try again.</p>
 <button class="b" id="fmR" type="button" hidden>Try Again</button>
+<div id="fmC" hidden><p id="fmCw" style="text-wrap:balance">The voice and the camera work in Chrome.</p><a class="b" id="fmCa" style="display:block;box-sizing:border-box;text-decoration:none">Open in Chrome</a><p class="s"><button type="button" class="fmL" id="fmCh">Open It Here</button></p></div>
 <form id="fmQ" autocomplete="on" onsubmit="return false"><input type="text" name="username" autocomplete="username" value="DAILYSPOON TEACHER" readonly tabindex="-1" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0"><div class="fmIw"><input id="fmI" name="password" type="password" autocomplete="current-password" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="Code" aria-label="Code"><button type="button" id="fmE" class="fmE" aria-label="Show the code">Show</button></div><button class="b" id="fmG" type="submit">Open</button><p id="fmX" class="s" hidden></p><p class="s fmS"><button type="button" class="fmL" id="fmV">Saved Code</button></p></form></div></div>
 <script>
 (function(){var D=document,W=window,SITE="spclass",N="SC_K",h=location.hash||"",m=/[#&]k=([A-Za-z0-9_-]{43})(?=&|$)/.exec(h),k=null,MAN=null,bad=false;
@@ -58,6 +59,8 @@ $("fmE").onclick=function(){var i=$("fmI"),s=i.type==="password";i.type=s?"text"
 $("fmV").onclick=function(){if(!(navigator.credentials&&navigator.credentials.get&&W.PasswordCredential)){say("Use the key sign on the keyboard, or open passwords.google.com.");return}
  navigator.credentials.get({password:true,mediation:"optional"}).then(function(c){if(c&&c.password){$("fmI").value=c.password;$("fmG").click()}else say("No saved code on this device yet. It is saved after the first opening.")},function(){say("No saved code on this device yet.")})};
 
+var ua=navigator.userAgent,here=false;try{here=sessionStorage.getItem("fmHere")==="1"||!!localStorage.getItem(N)}catch(e){}
+if(!here&&/^http/.test(location.protocol)&&/FBAN|FBAV|FB_IAB|FBIOS|Messenger|Instagram/i.test(ua)){lock();$("fmK").hidden=true;$("fmQ").hidden=true;$("fmC").hidden=false;if(/Android/i.test(ua))$("fmCa").href="intent://"+location.host+location.pathname+location.search+"#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url="+encodeURIComponent(location.href)+";end";else{$("fmCa").style.display="none";$("fmCw").innerHTML="The voice and the camera work in Safari.<br>Open the menu of this window, then choose Safari."}$("fmCh").onclick=function(){try{sessionStorage.setItem("fmHere","1")}catch(e){}location.reload()};return}
 W.addEventListener("hashchange",function(){if(/[#&]k=[A-Za-z0-9_-]{43}(&|$)/.test(location.hash))location.reload()});
 if(!k){lock();return}
 if(!(W.crypto&&crypto.subtle&&W.DecompressionStream&&W.TextEncoder&&W.Response&&W.fetch&&W.Blob)){lock("fmB");return}
